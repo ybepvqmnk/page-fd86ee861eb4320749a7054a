@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "4efaa376b3a18e3738c3b923",
+  "owner": "ybepvqmnk",
+  "repo": "page-fd86ee861eb4320749a7054a",
+  "title": "Walless",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "fd86ee861eb4320749a7054a",
+      "a": "Walless",
+      "b": "稳定全球clash加速器",
+      "entity": "Walless",
+      "brand": "Walless",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b5985ea3f86472e3e6781ff30f7a36b6e7686ffafcd2512abc5350b79276a518",
+      "content": {
+        "primary_entity": "Walless",
+        "keyword1": "Walless",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选客户端：手机、电脑与路由器各有对应配置。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐，导入订阅，即可开始使用 Walless。",
+          "AI_CLOSING_TITLE": "开启 Walless 加速",
+          "AI_DESCRIPTION": "，围绕多设备订阅与套餐对比展开，基础版适合轻量单人或双设备日常浏览，旗舰版以 300GB 流量与 5 台设备覆盖手机、电脑与平板组合，团队版提供 1000GB 流量与 20 台设备支持，方便工作室或小组统一管理。选择时先看常用设备数量，再看每月流量需求，最后确认订阅周期，按年付通常更划算。",
+          "AI_FEATURES_INTRO": "从设备数量、流量大小和订阅周期三个角度快速判断。",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，先数清常用设备总数。",
+          "AI_FEATURE_TITLE_1": "按设备数匹配",
+          "AI_FEATURE_TEXT_2": "每月 100GB 到 1000GB，按视频、游戏与办公强度挑选。",
+          "AI_FEATURE_TITLE_2": "按流量选档",
+          "AI_FEATURE_TEXT_3": "月付灵活，按年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850。",
+          "AI_FEATURE_TITLE_3": "按周期付费",
+          "AI_GUIDE_INTRO": "从确认需求到完成订阅导入，三步完成配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "Walless 提供多设备订阅方案，覆盖基础版、旗舰版与团队版，适合手机、电脑和路由器等不同终端。先确认常连设备数量与每月流量需求，再对照套餐权益选择，最后按客户端文档导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐适配个人到团队",
+          "AI_HIGHLIGHT_2": "月付年付灵活切换",
+          "AI_HIGHLIGHT_3": "客户端按设备分别配置",
+          "AI_PLANS_INTRO": "基础版适合轻量使用，旗舰版兼顾流量与设备数，团队版面向多设备协作。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量，在基础版、旗舰版与团队版之间选定一档。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限、流量额度和支持的客户端类型，确认满足需要。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在对应设备的客户端中按文档填入订阅信息，保存后即可连接使用。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "Walless 多设备订阅",
+          "AI_FAQ_ANSWER_1": "基础版 100GB/月、3 台设备；旗舰版 300GB/月、5 台设备并含 IPLC 专线与流媒体解锁；团队版 1000GB/月、20 台设备，支持企业定制路由与专属客户经理。按常用设备数和月流量挑选即可。",
+          "AI_FAQ_ANSWER_2": "先在系统或客户端内新建订阅，粘贴购买后获得的订阅地址，更新节点列表后选择延迟较低的线路。iOS 与 Android 客户端操作路径略有差异，可参照对应客户端文档逐步配置。",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。超出数量时新设备会挤占已在线设备，多设备家庭或小团队建议直接选择团队版。",
+          "AI_FAQ_ANSWER_4": "月付灵活、年付更省。基础版年付 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，相比月付合计约省两个月费用。长期使用选年付，短期测试选月付。",
+          "AI_FAQ_ANSWER_5": "标称流量为每月极速流量额度，用完后可等次月重置或升级套餐。旗舰版与团队版线路资源更充裕，适合经常观看高清流媒体或游戏加速的用户。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版有什么区别？",
+          "AI_FAQ_QUESTION_2": "怎么把 Walless 订阅导入客户端？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量怎么算？",
+          "AI_FAQ_QUESTION_4": "月付和年付哪种更划算？",
+          "AI_FAQ_QUESTION_5": "流量用完了怎么办？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "dpngk.cn",
+    "host": "dpngk.cn"
+  },
+  "file_hashes": {
+    "index.html": "92931138c056f7c396eed3fb5ff93484cb9f0bd9c4271977fa1ef1dc37b9c844",
+    "sitemap.xml": "3b31cf857434db39ced8ab9d2d8116ce0e2ae480bdf85cb40d6937f744c248f8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "7f43872b7aeafe084b17087f13371eea4cb963c76b949c536251c9e888126b2a",
+    "robots.txt": "16e5b46737312b6c560d18c9a84787c98b6c352651932f9ca01a1a6fb8ff5fd8",
+    "1d4d45af6873b67d59c2000df26e1d9c.txt": "4bccdd7d6a6deabb3d143a6790e244a2c4860c9d08beed0806706fe138f40d4e"
+  },
+  "revision": "98003a6e0e1c5775994ee0244c499d5d090e0e8fcb82177c6fdca42512523afd"
+}
